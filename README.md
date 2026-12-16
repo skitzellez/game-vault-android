@@ -222,6 +222,8 @@ Thank you for playing. 💙
 
 - Created by **[Skitzelles](https://github.com/skitzellez)**. The code was written with an AI assistant
   (Claude) working with the project owner.
+- **PSYCHOsmurfZA**: testing on real devices (Anbernic RG476H), detailed problem reports with the causes tracked down,
+  research into Mali graphics drivers, and the idea for the Collector's Shelf look (from their Spartan Launcher).
 - The emulators above and their authors: RetroArch and the libretro cores (the full list with licences and sources is in
   [CORES.md](https://github.com/skitzellez/RetroArch-GameVault/blob/gamevault/pkg/android/phoenix/gamevault/CORES.md)),
   Dolphin, PPSSPP, NetherSX2 / AetherSX2, ARMSX2, DuckStation, Flycast, Azahar, melonDS, X1 BOX (izzy2lost) and
