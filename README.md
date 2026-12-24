@@ -139,14 +139,16 @@ it before it goes anywhere. You can also ask on the **[Game Vault Discord](https
 
 ## 🔒 Privacy: what Game Vault sends
 
-Game Vault only **reads** your games; nothing is ever uploaded. It goes online for three things only:
+Game Vault only **reads** your games; your games are never uploaded. It goes online for:
 
-- box art from `thumbnails.libretro.com` and `art.gametdb.com` (the game's name or disc ID is in the address),
-- the newest version number from this project's update file on GitHub,
-- the emulator or update you tap **Install** for, from its project's GitHub releases,
-- links you tap yourself (Discord).
+- box art and pictures (the game's name or disc ID is in the address),
+- the newest version number, and updates and emulators, from this project's and each emulator's GitHub releases,
+- the **Chat**: anyone can read it. To write, you sign in with Discord. Your messages show your Discord display name,
+  in Game Vault and in our Discord, and are deleted after 3 days,
+- the Daily Challenge, online rooms and RetroAchievements, when you use them,
+- links you tap yourself.
 
-No accounts, no ads, no tracking.
+No Game Vault account needed, no ads, no tracking. More in the [privacy page](https://gamevault.fyi/privacy).
 
 <!-- gv-family:start -->
 ## 🎮 The Game Vault family
