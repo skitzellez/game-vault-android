@@ -39,6 +39,10 @@
   <img src="art/screens/system.jpg" alt="One system's shelf" width="30%">
 </p>
 
+<p align="center">
+  <img src="art/screens/reading.jpg" alt="The Reading tab: comics, manga, books and magazines" width="30%">
+</p>
+
 <table align="center">
   <tr>
     <td align="center" width="33%"><h3>📱 1. Put games on</h3>The phone, an SD card or a USB drive. Any folders, any names, zipped or not.</td>
@@ -77,6 +81,8 @@ From the maker of **[Game Vault for Xbox](https://github.com/skitzellez/xbox-gam
 - **Updates:** new versions download by themselves on Wi-Fi. Game Vault shows a popup when its own update is out and opens again after it;
   RetroArch and X1 BOX for Game Vault update by themselves, or show a banner to tap if Android wants you to confirm. Turn it off in Options.
 - **Chat:** talk with other players, on Xbox, on your phone and in our Discord. Reading is open to all; to write, sign in with Discord.
+- **Reading:** comics, manga, books and magazines. Free ones are ready to read, and you can add your own files
+  (CBZ, CBR, CB7, PDF, EPUB, TXT). It keeps your place.
 - **Daily Challenge:** one classic game a day for everyone, with a RetroAchievements leaderboard shared with the Xbox players.
 - **Made for touch and for controllers:** phones, tablets, Android TV, and controllers such as Backbone,
   Razer Kishi or any Bluetooth pad.
@@ -149,6 +155,7 @@ Game Vault only **reads** your games; your games are never uploaded. It goes onl
 - the newest version number, and updates and emulators, from this project's and each emulator's GitHub releases,
 - the **Chat**: anyone can read it. To write, you sign in with Discord. Your messages show your Discord display name,
   in Game Vault and in our Discord, and are deleted after 3 days,
+- the free comics, manga, books and magazines, from gamevault.fyi, when you open the Reading tab (your own files are never uploaded),
 - the Daily Challenge, online rooms and RetroAchievements, when you use them,
 - links you tap yourself.
 
@@ -239,6 +246,9 @@ Thank you for playing. 💙
   Dolphin, PPSSPP, NetherSX2 / AetherSX2, ARMSX2, DuckStation, Flycast, Azahar, melonDS, X1 BOX (izzy2lost) and
   [X1 BOX for Game Vault](https://github.com/skitzellez/x1box-gamevault) with the free [SpiritBoot](https://github.com/Mainkill1/SpiritBoot) BIOS.
 - How each emulator is handed a game follows the lists published by [ES-DE](https://es-de.org) (MIT).
+- CBR and CB7 files open with [libarchive](https://www.libarchive.org) (BSD) through
+  [libarchive-android](https://github.com/zhanghai/libarchive-android) by Hai Zhang (Apache 2.0).
+- The free comics, manga, books and magazines belong to their authors and publishers; each one shows its credit and licence in the app.
 - Title data from GameTDB, box art from the libretro thumbnail server and GameTDB.
 
 ## 📜 Licence
