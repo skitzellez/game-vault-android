@@ -74,8 +74,8 @@ From the maker of **[Game Vault for Xbox](https://github.com/skitzellez/xbox-gam
   Android asks once, and the game starts. **RetroArch for Game Vault** comes with every core inside, so there is
   nothing to download inside RetroArch.
 - **Original Xbox with nothing to set up:** **X1 BOX for Game Vault** has a free Xbox BIOS and a blank hard disk built in.
-- **Updates by itself:** Game Vault, RetroArch for Game Vault and X1 BOX for Game Vault download new versions on their own. If Android wants you to
-  confirm, a banner shows: tap it to install. Turn it off in Options.
+- **Updates:** new versions download by themselves on Wi-Fi. Game Vault shows a popup when its own update is out and opens again after it;
+  RetroArch and X1 BOX for Game Vault update by themselves, or show a banner to tap if Android wants you to confirm. Turn it off in Options.
 - **Chat:** talk with other players, on Xbox, on your phone and in our Discord. Reading is open to all; to write, sign in with Discord.
 - **Daily Challenge:** one classic game a day for everyone, with a RetroAchievements leaderboard shared with the Xbox players.
 - **Made for touch and for controllers:** phones, tablets, Android TV, and controllers such as Backbone,
@@ -131,8 +131,9 @@ need none.
 
 ## 🔄 Updating
 
-Game Vault updates itself (Options › *Automatic Updates*). On Android 12 and newer that usually happens without asking; on older versions a notice in
-the library lets you install it with one tap. You can also look with Options › *Check for updates*. Your library is always kept.
+Game Vault shows a popup when a new version is out; you can also look with Options › *Check for updates*. Your library is always kept.
+To open again by itself after an update, Android 10 to 14 asks you once to allow *Display over other apps*. Game Vault uses it for nothing
+else, and you can skip it: Android's own update screen then ends with an Open button, as it does on Android 15 and newer.
 
 ## 🐞 Reporting a problem
 
